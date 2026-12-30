@@ -9,6 +9,19 @@ The correct national policy ranked first on **8 of 8** country-specific test que
 
 To try the live service, open the Google Cloud design, choose **Open the Google Cloud demo**, then select **Nordbank Policy Assistant**. Use fictional data only.
 
+## Cloud services and vendors
+
+**Google Cloud · 23 services and capabilities in the main implementation, plus 3 in separate experiments.** The 26 entries below follow the numbered inventory in the Google Cloud design. They cover the full project, including deployment and monitoring.
+
+| Area | Count | Google Cloud services and capabilities |
+|---|---:|---|
+| Chat, retrieval and safety | 6 | Cloud Run, Gemini Enterprise, Vertex AI, Model Armor, Sensitive Data Protection, IAM |
+| Fleet operations and analytics | 7 | Vertex AI Agent Engine, BigQuery with BigQuery ML, Cloud Storage, Dataproc Serverless, Vertex AI Model Registry, Vertex AI Gen AI evaluation service, Compute Engine |
+| Delivery and operations | 10 | Cloud Build, Artifact Registry, Cloud Logging, Cloud Monitoring, Cloud Trace, Error Reporting, Managed Service for Prometheus, Pub/Sub, Security Command Center, Cloud Billing budgets |
+| Separate experiments | 3 | Vertex AI RAG Engine, GKE Autopilot, Cloud NAT |
+
+Gemini runs through Vertex AI. The Azure and AWS implementations have their own service counts.
+
 ## Why the country matters
 
 > Hur snabbt får en kund i Finland ett ersättningskort?
