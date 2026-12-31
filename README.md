@@ -48,6 +48,10 @@ I replayed a Linux incident with **1,570 synthetic log lines**. Python grouped t
 
 Both runs left two rollback proposals and a security ticket for an operator to review. A separate test on ten Red Hat Enterprise Linux containers detected both unapproved services I planted.
 
+## Handling an interrupted chat
+
+I tested a connection that ends after a text fragment, before the service confirms completion. The local widget discards the incomplete answer. If the editor is empty, it restores the original question for review. A new draft stays intact. A retry requires the visitor to submit again.
+
 ## How I built and tested it
 
 - **Chat and retrieval.** A Cloud Run website and Gemini Enterprise call private agents over Agent2Agent. Vertex AI provides Gemini and multilingual embeddings. Sensitive Data Protection redacts personal data, and Model Armor screens requests and replies.
